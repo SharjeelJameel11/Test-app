@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html {
+    font-size: 10px;
+}
+    
+.dashboard {
+    font-family: inter;
+}
